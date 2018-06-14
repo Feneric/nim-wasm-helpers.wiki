@@ -9,3 +9,7 @@ This is a place to keep information on using Nim with WebAssembly that can be a 
 * The `emscripten_run_script` handling should be all placed in an external Nim file that can be used by all Nim source files that need it.
 
 * Support needs to be added for SDL.
+
+### Miscellany
+
+There's a blog post that discusses this topic in more detail: [Spiria Nim -> WASM Blog Post](https://www.spiria.com/en/blog/web-applications/webassembly-nim)
